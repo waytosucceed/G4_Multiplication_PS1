@@ -1,0 +1,161 @@
+{
+  "heading": "G4Multiplication As Equal Grouping And Repeated Addition",
+  "topics": [
+    {
+      "heading": "Multiplication As Equal Grouping And Repeated Addition",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Arya arranges equal groups of cookies on plates for her party. Look at the picture and complete the multiplication sentence.<br><img width='35%' src='./assests/images/question/1.png'><br>______ groups of ______",
+    "input": ["",""],
+    "answer": ["5","4"]
+  },
+  {
+    "questionNo": 2,
+    "question": "Arya places juice cups in equal groups so every guest gets the same amount. Use the picture to complete the multiplication statement.<br><img width='45%' src='./assests/images/question/2.png'><br>______ groups of ______",
+    "input": ["",""],
+    "answer": ["8","7"]
+  },
+  {
+    "questionNo": 3,
+    "question": "Arya has arranged flowers in equal groups around the garden. Look at the picture and find how many items there are in total.<br><img width='30%' src='./assests/images/question/3.png'><br>______ × ______ = ______",
+    "input": ["","",""],
+    "answer": ["6","6","36"]
+  },
+  {
+    "questionNo": 4,
+    "question": "To make sure she has enough treats, Arya counts all the cupcakes shown in the picture. What is the total number of items?<br><img width='60%' src='./assests/images/question/4.png'><br>______ × ______ = ______",
+    "input": ["","",""],
+    "answer": ["2","7","14"]
+  },
+  {
+    "questionNo": 5,
+    "question": "Arya wants every guest to get the same number of lollipops. Look at the picture and choose how many equal groups she has made.",
+    "options": [
+      { "text": "3 groups" },
+      { "text": "4 groups" },
+      { "text": "5 groups" },
+      { "text": "6 groups" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 6,
+    "question": "To check fairness, Arya looks at one group of decorative kites in the picture. Using the picture, write how many items are in each group.",
+    "options": [
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" },
+      { "text": "6" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+  "questionNo": 7,
+  "question": "Arya counts the party chairs group by group instead of one by one. Look at the picture and write the repeated addition sentence that shows how she counted.",
+  "type": "repeated-addition",
+  "groups": 5,
+  "input": ["","","","","",""],
+  "answer": ["8","8","8","8","8","40"],
+  "image": "./assests/images/question/7.png"
+},
+  {
+    "questionNo": 8,
+    "question": "Arya explains that multiplication is the same as adding the same number again and again. Look at the picture and write the repeated addition sentence that shows how she counted the cakes.",
+    "input": ["","","","","",""],
+    "input_mul": ["",""],
+    "answer": ["4","4","4","4","4","4"],
+    "answer_mul": ["6","4"],
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 9,
+    "question": "If Arya adds one more equal group to the arrangement shown in the picture, which of the following options will represent the new model?",
+    "options": [
+      { "text": "2 + 2 + 2 + 2 + 2" },
+      { "text": "3 + 3 + 3 + 3" },
+      { "text": "3 + 3 + 3" },
+      { "text": "2 + 2 + 2" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 10,
+    "question": "If Arya removes one item from each group in the picture, which expression will represent the new arrangement?",
+    "options": [
+      { "text": "6 + 6" },
+      { "text": "5 + 5 + 5" },
+      { "text": "4 + 4 + 4" },
+      { "text": "3 + 3 + 3 + 3" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 11,
+    "question": "Arya arranges candies in neat rows and columns so they look organised.<br> Which multiplication sentence matches the rows and columns shown in the picture?",
+    "options": [
+      { "text": "6 × 8 = 48" },
+      { "text": "6 × 7 = 42" },
+      { "text": "7 × 5 = 35" },
+      { "text": "7 × 8 = 56" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 12,
+    "question": "Arya wants to describe another arrangement using multiplication.<br> Which multiplication sentence matches the rows and columns shown in the picture?",
+    "options": [
+      { "text": "3 × 3" },
+      { "text": "4 × 4" },
+      { "text": "3 × 5" },
+      { "text": "4 × 3" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 13,
+    "question": "Arya looks at the picture of snacks arranged for the party. She says the picture shows 7 + 7 + 7.<br> Her friend says the picture shows 6 + 6 + 6.<br> Who is right?",
+    "options": [
+      { "text": "Arya" },
+      { "text": "Her friend" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 14,
+    "question": "Two friends are counting the same arrangement of fruit baskets.<br> One friend says the picture shows 5 groups of 4 fruits.<br> The other friend says the picture shows 4 groups of 5 fruits.<br> Who is right?",
+    "options": [
+      { "text": "First friend" },
+      { "text": "Second friend" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 15,
+    "question": "Two friends are counting chocolates arranged for the party.<br> One friend says the picture shows 3 rows of 8 chocolates. <br>The other friend says the picture shows 4 rows of 7 chocolates.<br> Who is right?",
+    "options": [
+      { "text": "First friend" },
+      { "text": "Second friend" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/15.png"
+  }
+]
+
+    }
+  ]
+}
